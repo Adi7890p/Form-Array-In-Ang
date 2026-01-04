@@ -1,0 +1,11 @@
+.custom{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.grp{
+    display: flex;
+    flex-direction: row;
+    gap: 0.3rem;
+}
