@@ -1,4 +1,5 @@
 # FormArray
+<img width="1919" height="703" alt="image" src="https://github.com/user-attachments/assets/6b45655d-a12b-4224-93fa-21618211ac68" />
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
 
